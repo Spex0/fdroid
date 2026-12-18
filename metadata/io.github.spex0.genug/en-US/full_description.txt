@@ -1,0 +1,17 @@
+Genug (German for "enough") is a tiny app that blocks exactly two things, and only inside Snapchat:
+
+* Spotlight: the Spotlight tab, and Spotlight videos played inside Discover
+* Stories: the Stories tab with Discover, and creator stories opened from search or links
+
+When one of them opens, Genug sends you straight back to the camera. Chats, snaps, the camera, the map and every other app stay free. A friend's story opened from a chat still plays.
+
+Features:
+
+* Two switches, nothing else to configure
+* Lock settings: once locked, blocks can't be turned off. Only uninstalling Genug or turning off its accessibility service undoes it.
+* Guided setup that asks for every permission it needs
+* Keeps working when Snapchat changes its layout: after every Snapchat update Genug checks whether its detection still fits, and adopts new screen IDs that other open-source blockers (Curbox, FocusForge, Feed Block) have published. It only adopts IDs that really exist in your installed Snapchat version, and tells you if blocking stopped working.
+
+Privacy: Genug uses an accessibility service that only receives events from Snapchat; no other app is ever read. There is no account, no analytics and no ads. The only network access is downloading those public detection rules from GitHub; Genug sends no data of its own.
+
+Genug is not affiliated with or endorsed by Snap Inc. "Snapchat" and "Spotlight" are trademarks of Snap Inc.

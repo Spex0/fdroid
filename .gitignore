@@ -1,0 +1,10 @@
+# Secrets: repo signing key and its passwords. Backed up in the private Spex0/genug-signing repo.
+config.yml
+keystore.p12
+*.jks
+# fdroidserver scratch
+tmp/
+.fdroid*
+*.bak
+# Build-machine status files (contain local paths; clients do not need them)
+repo/status/

@@ -1,0 +1,1 @@
+First public release: block Snapchat Spotlight and Stories, send you to the camera, lock settings, self-updating detection.
